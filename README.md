@@ -3,7 +3,7 @@
 Kestrel is a 1.0 m foamboard flying wing with four lift motors and a pusher (a "4+1 quadplane"),
 flown by ArduPlane 4.7.3. It takes off and lands like a quadcopter, and cruises like a plane.
 
-- **Cost:** about $197–272 for the aircraft and $225–324 in total, including an Xbox-controller radio
+- **Cost:** about $205–282 for the aircraft and $233–334 in total, including an Xbox-controller radio
   bridge in place of a transmitter (`build/bom.yaml`).
 - **Design:** sized, shaped, built in CAD, balanced and flown in simulation before any part is
   bought. The plan and the reasoning are in `PLAN.md` (kept in the project folder).
